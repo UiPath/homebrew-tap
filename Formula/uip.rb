@@ -1,9 +1,9 @@
 class Uip < Formula
   desc "UiPath CLI for automation lifecycle management"
   homepage "https://www.npmjs.com/package/@uipath/cli"
-  version "1.208.0"
+  version "1.208.1"
   url "https://registry.npmjs.org/@uipath/cli/-/cli-#{version}.tgz"
-  sha256 "10900d62625bc8596a6f1b59e59854d6a873f2c55e5cd6dfaade7bd75d096b4a"
+  sha256 "72da05008e717dd6ac9afa06cf496497177d19829dc2124cad252aaab1e91ede"
 
   depends_on "node"
 
